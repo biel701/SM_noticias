@@ -1,0 +1,12 @@
+body{
+    background-color: khaki;
+    font-style: italic;
+    text-align: center;
+}
+button{
+    border-radius: 10px;
+    background-color: lawngreen;
+}
+input{
+    border-radius: 10px;
+}
